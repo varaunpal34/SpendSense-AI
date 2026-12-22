@@ -1,0 +1,501 @@
+date,description,amount,type,category,is_anomaly
+2026-01-19,Transport Transaction,1539,Expense,Transport,0
+2026-03-10,Transport Transaction,1712,Expense,Transport,0
+2026-06-15,Healthcare Transaction,1599,Expense,Healthcare,0
+2026-03-12,Healthcare Transaction,1775,Expense,Healthcare,0
+2026-02-05,Salary,23588,Income,Income,0
+2026-02-24,Shopping Transaction,2022,Expense,Shopping,0
+2026-05-28,Food Transaction,1017,Expense,Food,0
+2026-04-07,Food Transaction,1357,Expense,Food,0
+2026-02-23,Food Transaction,430,Expense,Food,0
+2026-05-13,Transport Transaction,1379,Expense,Transport,0
+2026-03-22,Healthcare Transaction,1948,Expense,Healthcare,0
+2026-04-04,Transport Transaction,634,Expense,Transport,0
+2026-06-13,Healthcare Transaction,1447,Expense,Healthcare,0
+2026-03-13,Groceries Transaction,1324,Expense,Groceries,0
+2026-03-28,Groceries Transaction,576,Expense,Groceries,0
+2026-04-29,Groceries Transaction,1287,Expense,Groceries,0
+2026-06-14,Unusual Shopping Transaction,57372,Expense,Shopping,1
+2026-02-22,Groceries Transaction,1481,Expense,Groceries,0
+2026-02-23,Healthcare Transaction,2124,Expense,Healthcare,0
+2026-04-20,Transport Transaction,1163,Expense,Transport,0
+2026-05-28,Unusual Shopping Transaction,43412,Expense,Shopping,1
+2026-01-26,Unusual Healthcare Transaction,20245,Expense,Healthcare,1
+2026-01-12,Transport Transaction,977,Expense,Transport,0
+2026-01-29,Food Transaction,1231,Expense,Food,0
+2026-06-07,Salary,49937,Income,Income,0
+2026-01-02,Utilities Transaction,1337,Expense,Utilities,0
+2026-02-28,Unusual Food Transaction,17431,Expense,Food,1
+2026-03-20,Healthcare Transaction,546,Expense,Healthcare,0
+2026-06-16,Groceries Transaction,1577,Expense,Groceries,0
+2026-01-01,Transport Transaction,875,Expense,Transport,0
+2026-06-10,Unusual Groceries Transaction,19758,Expense,Groceries,1
+2026-05-25,Shopping Transaction,3255,Expense,Shopping,0
+2026-06-18,Food Transaction,585,Expense,Food,0
+2026-02-09,Healthcare Transaction,1147,Expense,Healthcare,0
+2026-04-05,Healthcare Transaction,1850,Expense,Healthcare,0
+2026-06-05,Utilities Transaction,569,Expense,Utilities,0
+2026-01-12,Transport Transaction,983,Expense,Transport,0
+2026-02-10,Healthcare Transaction,1280,Expense,Healthcare,0
+2026-01-26,Healthcare Transaction,1103,Expense,Healthcare,0
+2026-02-11,Salary,35498,Income,Income,0
+2026-02-20,Salary,43532,Income,Income,0
+2026-03-02,Utilities Transaction,2820,Expense,Utilities,0
+2026-05-06,Unusual Groceries Transaction,25680,Expense,Groceries,1
+2026-06-20,Utilities Transaction,2786,Expense,Utilities,0
+2026-03-02,Freelance Work,2295,Income,Income,0
+2026-05-20,Food Transaction,1076,Expense,Food,0
+2026-01-17,Shopping Transaction,2335,Expense,Shopping,0
+2026-04-09,Groceries Transaction,2322,Expense,Groceries,0
+2026-05-27,Food Transaction,895,Expense,Food,0
+2026-03-24,Groceries Transaction,521,Expense,Groceries,0
+2026-03-15,Freelance Work,6857,Income,Income,0
+2026-02-20,Utilities Transaction,1455,Expense,Utilities,0
+2026-01-31,Shopping Transaction,2392,Expense,Shopping,0
+2026-03-13,Utilities Transaction,362,Expense,Utilities,0
+2026-01-24,Healthcare Transaction,1887,Expense,Healthcare,0
+2026-06-18,Utilities Transaction,1578,Expense,Utilities,0
+2026-04-28,Healthcare Transaction,2147,Expense,Healthcare,0
+2026-06-01,Food Transaction,593,Expense,Food,0
+2026-01-26,Shopping Transaction,4651,Expense,Shopping,0
+2026-03-20,Salary,22604,Income,Income,0
+2026-06-20,Unusual Groceries Transaction,22595,Expense,Groceries,1
+2026-01-04,Healthcare Transaction,1660,Expense,Healthcare,0
+2026-06-19,Groceries Transaction,1024,Expense,Groceries,0
+2026-03-17,Unusual Transport Transaction,19094,Expense,Transport,1
+2026-02-20,Groceries Transaction,2430,Expense,Groceries,0
+2026-06-13,Food Transaction,642,Expense,Food,0
+2026-02-06,Utilities Transaction,2229,Expense,Utilities,0
+2026-03-19,Groceries Transaction,1544,Expense,Groceries,0
+2026-04-02,Shopping Transaction,4413,Expense,Shopping,0
+2026-04-16,Groceries Transaction,866,Expense,Groceries,0
+2026-06-21,Salary,48121,Income,Income,0
+2026-03-12,Salary,27849,Income,Income,0
+2026-05-21,Utilities Transaction,677,Expense,Utilities,0
+2026-03-28,Food Transaction,572,Expense,Food,0
+2026-02-04,Groceries Transaction,559,Expense,Groceries,0
+2026-02-23,Transport Transaction,1181,Expense,Transport,0
+2026-04-17,Groceries Transaction,888,Expense,Groceries,0
+2026-06-10,Healthcare Transaction,2249,Expense,Healthcare,0
+2026-02-01,Groceries Transaction,1116,Expense,Groceries,0
+2026-02-16,Shopping Transaction,1938,Expense,Shopping,0
+2026-06-15,Utilities Transaction,598,Expense,Utilities,0
+2026-01-05,Shopping Transaction,4182,Expense,Shopping,0
+2026-04-04,Unusual Transport Transaction,9980,Expense,Transport,1
+2026-01-10,Groceries Transaction,297,Expense,Groceries,0
+2026-05-18,Utilities Transaction,2238,Expense,Utilities,0
+2026-05-13,Shopping Transaction,3281,Expense,Shopping,0
+2026-03-25,Utilities Transaction,2767,Expense,Utilities,0
+2026-04-09,Food Transaction,1320,Expense,Food,0
+2026-06-28,Food Transaction,384,Expense,Food,0
+2026-01-07,Shopping Transaction,784,Expense,Shopping,0
+2026-04-25,Shopping Transaction,1290,Expense,Shopping,0
+2026-03-27,Food Transaction,260,Expense,Food,0
+2026-04-22,Transport Transaction,204,Expense,Transport,0
+2026-04-04,Healthcare Transaction,416,Expense,Healthcare,0
+2026-04-30,Freelance Work,9483,Income,Income,0
+2026-01-02,Food Transaction,603,Expense,Food,0
+2026-02-21,Food Transaction,196,Expense,Food,0
+2026-01-28,Salary,41038,Income,Income,0
+2026-03-08,Shopping Transaction,1821,Expense,Shopping,0
+2026-02-10,Healthcare Transaction,1205,Expense,Healthcare,0
+2026-02-17,Salary,39673,Income,Income,0
+2026-02-13,Utilities Transaction,2451,Expense,Utilities,0
+2026-05-03,Salary,43757,Income,Income,0
+2026-06-27,Healthcare Transaction,1384,Expense,Healthcare,0
+2026-04-13,Freelance Work,11094,Income,Income,0
+2026-05-26,Transport Transaction,1027,Expense,Transport,0
+2026-03-23,Healthcare Transaction,2465,Expense,Healthcare,0
+2026-05-07,Shopping Transaction,4915,Expense,Shopping,0
+2026-04-28,Shopping Transaction,4764,Expense,Shopping,0
+2026-05-21,Healthcare Transaction,2376,Expense,Healthcare,0
+2026-06-15,Shopping Transaction,1408,Expense,Shopping,0
+2026-04-13,Salary,23366,Income,Income,0
+2026-01-05,Healthcare Transaction,1067,Expense,Healthcare,0
+2026-04-14,Utilities Transaction,544,Expense,Utilities,0
+2026-03-29,Transport Transaction,812,Expense,Transport,0
+2026-05-23,Salary,28002,Income,Income,0
+2026-01-09,Groceries Transaction,1630,Expense,Groceries,0
+2026-04-25,Salary,29088,Income,Income,0
+2026-03-25,Shopping Transaction,3306,Expense,Shopping,0
+2026-01-15,Groceries Transaction,493,Expense,Groceries,0
+2026-03-28,Shopping Transaction,4305,Expense,Shopping,0
+2026-02-15,Utilities Transaction,1506,Expense,Utilities,0
+2026-03-13,Utilities Transaction,2260,Expense,Utilities,0
+2026-02-26,Food Transaction,1104,Expense,Food,0
+2026-05-18,Utilities Transaction,2246,Expense,Utilities,0
+2026-05-05,Food Transaction,413,Expense,Food,0
+2026-06-18,Healthcare Transaction,2493,Expense,Healthcare,0
+2026-05-19,Shopping Transaction,3532,Expense,Shopping,0
+2026-04-24,Transport Transaction,1350,Expense,Transport,0
+2026-06-08,Shopping Transaction,3336,Expense,Shopping,0
+2026-04-01,Shopping Transaction,2223,Expense,Shopping,0
+2026-05-25,Healthcare Transaction,937,Expense,Healthcare,0
+2026-06-11,Shopping Transaction,1108,Expense,Shopping,0
+2026-01-11,Utilities Transaction,1880,Expense,Utilities,0
+2026-05-12,Food Transaction,535,Expense,Food,0
+2026-04-04,Transport Transaction,136,Expense,Transport,0
+2026-04-03,Utilities Transaction,2694,Expense,Utilities,0
+2026-03-26,Groceries Transaction,1960,Expense,Groceries,0
+2026-02-26,Food Transaction,1639,Expense,Food,0
+2026-06-26,Transport Transaction,757,Expense,Transport,0
+2026-02-22,Healthcare Transaction,788,Expense,Healthcare,0
+2026-02-06,Healthcare Transaction,1697,Expense,Healthcare,0
+2026-02-02,Unusual Transport Transaction,13332,Expense,Transport,1
+2026-06-06,Transport Transaction,801,Expense,Transport,0
+2026-04-17,Groceries Transaction,832,Expense,Groceries,0
+2026-02-12,Healthcare Transaction,2291,Expense,Healthcare,0
+2026-02-14,Groceries Transaction,1705,Expense,Groceries,0
+2026-04-16,Food Transaction,780,Expense,Food,0
+2026-01-15,Groceries Transaction,1476,Expense,Groceries,0
+2026-01-21,Food Transaction,680,Expense,Food,0
+2026-03-14,Shopping Transaction,2417,Expense,Shopping,0
+2026-02-28,Utilities Transaction,2551,Expense,Utilities,0
+2026-01-04,Shopping Transaction,3418,Expense,Shopping,0
+2026-01-29,Shopping Transaction,757,Expense,Shopping,0
+2026-05-30,Food Transaction,199,Expense,Food,0
+2026-04-05,Shopping Transaction,4286,Expense,Shopping,0
+2026-05-22,Salary,34011,Income,Income,0
+2026-01-11,Shopping Transaction,2836,Expense,Shopping,0
+2026-02-20,Transport Transaction,1655,Expense,Transport,0
+2026-04-30,Shopping Transaction,1446,Expense,Shopping,0
+2026-01-02,Food Transaction,1803,Expense,Food,0
+2026-02-11,Healthcare Transaction,783,Expense,Healthcare,0
+2026-04-22,Transport Transaction,1768,Expense,Transport,0
+2026-05-28,Groceries Transaction,2311,Expense,Groceries,0
+2026-03-25,Transport Transaction,187,Expense,Transport,0
+2026-06-01,Healthcare Transaction,2109,Expense,Healthcare,0
+2026-04-11,Utilities Transaction,383,Expense,Utilities,0
+2026-06-04,Shopping Transaction,1076,Expense,Shopping,0
+2026-04-23,Transport Transaction,1736,Expense,Transport,0
+2026-06-10,Transport Transaction,1193,Expense,Transport,0
+2026-05-04,Utilities Transaction,2892,Expense,Utilities,0
+2026-04-30,Healthcare Transaction,514,Expense,Healthcare,0
+2026-06-23,Unusual Shopping Transaction,28619,Expense,Shopping,1
+2026-02-14,Salary,26527,Income,Income,0
+2026-05-25,Utilities Transaction,2035,Expense,Utilities,0
+2026-06-26,Utilities Transaction,2417,Expense,Utilities,0
+2026-02-15,Salary,23026,Income,Income,0
+2026-03-27,Salary,48332,Income,Income,0
+2026-06-23,Groceries Transaction,1477,Expense,Groceries,0
+2026-03-12,Utilities Transaction,1276,Expense,Utilities,0
+2026-02-01,Healthcare Transaction,2146,Expense,Healthcare,0
+2026-04-04,Healthcare Transaction,295,Expense,Healthcare,0
+2026-01-24,Shopping Transaction,951,Expense,Shopping,0
+2026-03-26,Transport Transaction,643,Expense,Transport,0
+2026-01-22,Salary,23193,Income,Income,0
+2026-05-01,Shopping Transaction,4523,Expense,Shopping,0
+2026-03-03,Shopping Transaction,1467,Expense,Shopping,0
+2026-06-28,Salary,47954,Income,Income,0
+2026-03-01,Groceries Transaction,294,Expense,Groceries,0
+2026-05-15,Groceries Transaction,2158,Expense,Groceries,0
+2026-01-12,Unusual Transport Transaction,14901,Expense,Transport,1
+2026-01-13,Food Transaction,1128,Expense,Food,0
+2026-02-28,Shopping Transaction,3746,Expense,Shopping,0
+2026-05-22,Healthcare Transaction,1295,Expense,Healthcare,0
+2026-04-13,Transport Transaction,183,Expense,Transport,0
+2026-02-12,Salary,45460,Income,Income,0
+2026-03-20,Groceries Transaction,1879,Expense,Groceries,0
+2026-05-30,Food Transaction,580,Expense,Food,0
+2026-05-29,Healthcare Transaction,1255,Expense,Healthcare,0
+2026-01-14,Healthcare Transaction,955,Expense,Healthcare,0
+2026-01-24,Utilities Transaction,1516,Expense,Utilities,0
+2026-01-24,Freelance Work,3051,Income,Income,0
+2026-05-09,Groceries Transaction,2191,Expense,Groceries,0
+2026-06-17,Healthcare Transaction,1806,Expense,Healthcare,0
+2026-05-25,Transport Transaction,1544,Expense,Transport,0
+2026-05-14,Freelance Work,11180,Income,Income,0
+2026-04-18,Salary,23449,Income,Income,0
+2026-02-13,Freelance Work,13595,Income,Income,0
+2026-01-25,Unusual Utilities Transaction,33065,Expense,Utilities,1
+2026-03-08,Groceries Transaction,1948,Expense,Groceries,0
+2026-05-06,Healthcare Transaction,785,Expense,Healthcare,0
+2026-01-30,Food Transaction,776,Expense,Food,0
+2026-05-05,Salary,21883,Income,Income,0
+2026-01-30,Healthcare Transaction,2168,Expense,Healthcare,0
+2026-05-02,Food Transaction,936,Expense,Food,0
+2026-05-27,Healthcare Transaction,1126,Expense,Healthcare,0
+2026-03-25,Salary,32082,Income,Income,0
+2026-04-24,Salary,38187,Income,Income,0
+2026-02-24,Food Transaction,329,Expense,Food,0
+2026-03-21,Healthcare Transaction,1705,Expense,Healthcare,0
+2026-06-16,Transport Transaction,1186,Expense,Transport,0
+2026-05-27,Transport Transaction,1439,Expense,Transport,0
+2026-03-22,Transport Transaction,612,Expense,Transport,0
+2026-01-21,Freelance Work,12685,Income,Income,0
+2026-05-22,Salary,21747,Income,Income,0
+2026-01-25,Healthcare Transaction,1919,Expense,Healthcare,0
+2026-03-08,Groceries Transaction,1954,Expense,Groceries,0
+2026-05-22,Healthcare Transaction,2089,Expense,Healthcare,0
+2026-01-01,Transport Transaction,932,Expense,Transport,0
+2026-01-26,Transport Transaction,284,Expense,Transport,0
+2026-01-19,Groceries Transaction,319,Expense,Groceries,0
+2026-06-23,Transport Transaction,1687,Expense,Transport,0
+2026-01-22,Healthcare Transaction,883,Expense,Healthcare,0
+2026-02-10,Healthcare Transaction,346,Expense,Healthcare,0
+2026-06-19,Freelance Work,11448,Income,Income,0
+2026-03-26,Groceries Transaction,303,Expense,Groceries,0
+2026-04-13,Utilities Transaction,327,Expense,Utilities,0
+2026-04-28,Freelance Work,13225,Income,Income,0
+2026-04-25,Salary,19036,Income,Income,0
+2026-01-27,Utilities Transaction,1113,Expense,Utilities,0
+2026-03-23,Utilities Transaction,765,Expense,Utilities,0
+2026-03-16,Healthcare Transaction,700,Expense,Healthcare,0
+2026-05-28,Salary,35459,Income,Income,0
+2026-02-05,Food Transaction,231,Expense,Food,0
+2026-05-24,Groceries Transaction,1927,Expense,Groceries,0
+2026-03-24,Salary,21695,Income,Income,0
+2026-05-18,Freelance Work,9555,Income,Income,0
+2026-01-16,Freelance Work,6761,Income,Income,0
+2026-04-07,Transport Transaction,564,Expense,Transport,0
+2026-01-21,Groceries Transaction,1442,Expense,Groceries,0
+2026-03-07,Groceries Transaction,1576,Expense,Groceries,0
+2026-03-27,Transport Transaction,492,Expense,Transport,0
+2026-02-05,Groceries Transaction,692,Expense,Groceries,0
+2026-03-29,Transport Transaction,213,Expense,Transport,0
+2026-04-17,Food Transaction,158,Expense,Food,0
+2026-06-14,Transport Transaction,1534,Expense,Transport,0
+2026-02-01,Utilities Transaction,1274,Expense,Utilities,0
+2026-06-10,Transport Transaction,1787,Expense,Transport,0
+2026-05-21,Groceries Transaction,1066,Expense,Groceries,0
+2026-03-03,Freelance Work,4184,Income,Income,0
+2026-01-06,Transport Transaction,1037,Expense,Transport,0
+2026-06-03,Food Transaction,1002,Expense,Food,0
+2026-04-04,Food Transaction,1130,Expense,Food,0
+2026-04-28,Transport Transaction,872,Expense,Transport,0
+2026-03-07,Transport Transaction,368,Expense,Transport,0
+2026-06-27,Transport Transaction,1763,Expense,Transport,0
+2026-02-09,Freelance Work,13610,Income,Income,0
+2026-04-06,Transport Transaction,1791,Expense,Transport,0
+2026-04-09,Shopping Transaction,3037,Expense,Shopping,0
+2026-02-23,Shopping Transaction,4607,Expense,Shopping,0
+2026-05-22,Utilities Transaction,2923,Expense,Utilities,0
+2026-04-01,Healthcare Transaction,1234,Expense,Healthcare,0
+2026-05-14,Shopping Transaction,2094,Expense,Shopping,0
+2026-02-27,Salary,41549,Income,Income,0
+2026-02-20,Healthcare Transaction,1253,Expense,Healthcare,0
+2026-01-19,Healthcare Transaction,1016,Expense,Healthcare,0
+2026-03-12,Utilities Transaction,1162,Expense,Utilities,0
+2026-05-13,Shopping Transaction,4504,Expense,Shopping,0
+2026-03-12,Groceries Transaction,203,Expense,Groceries,0
+2026-02-06,Shopping Transaction,3902,Expense,Shopping,0
+2026-01-15,Food Transaction,424,Expense,Food,0
+2026-04-15,Food Transaction,1106,Expense,Food,0
+2026-05-18,Groceries Transaction,1305,Expense,Groceries,0
+2026-06-08,Food Transaction,762,Expense,Food,0
+2026-01-18,Utilities Transaction,528,Expense,Utilities,0
+2026-04-27,Transport Transaction,538,Expense,Transport,0
+2026-02-11,Transport Transaction,1655,Expense,Transport,0
+2026-02-20,Salary,20160,Income,Income,0
+2026-04-06,Freelance Work,3853,Income,Income,0
+2026-05-14,Transport Transaction,920,Expense,Transport,0
+2026-04-08,Salary,32539,Income,Income,0
+2026-01-04,Salary,47403,Income,Income,0
+2026-04-12,Utilities Transaction,1674,Expense,Utilities,0
+2026-01-13,Transport Transaction,716,Expense,Transport,0
+2026-03-14,Freelance Work,14023,Income,Income,0
+2026-04-27,Groceries Transaction,541,Expense,Groceries,0
+2026-05-11,Transport Transaction,1356,Expense,Transport,0
+2026-02-01,Utilities Transaction,1791,Expense,Utilities,0
+2026-03-24,Unusual Utilities Transaction,23553,Expense,Utilities,1
+2026-04-05,Unusual Food Transaction,14791,Expense,Food,1
+2026-02-09,Transport Transaction,1563,Expense,Transport,0
+2026-06-06,Freelance Work,12520,Income,Income,0
+2026-06-28,Salary,35708,Income,Income,0
+2026-02-14,Groceries Transaction,2427,Expense,Groceries,0
+2026-03-25,Shopping Transaction,3891,Expense,Shopping,0
+2026-01-11,Utilities Transaction,1202,Expense,Utilities,0
+2026-02-03,Healthcare Transaction,1890,Expense,Healthcare,0
+2026-02-21,Healthcare Transaction,1260,Expense,Healthcare,0
+2026-04-21,Salary,42928,Income,Income,0
+2026-03-08,Shopping Transaction,1839,Expense,Shopping,0
+2026-02-12,Transport Transaction,631,Expense,Transport,0
+2026-01-19,Healthcare Transaction,2310,Expense,Healthcare,0
+2026-02-05,Healthcare Transaction,2180,Expense,Healthcare,0
+2026-05-11,Healthcare Transaction,636,Expense,Healthcare,0
+2026-01-07,Transport Transaction,956,Expense,Transport,0
+2026-02-22,Groceries Transaction,574,Expense,Groceries,0
+2026-04-08,Food Transaction,1931,Expense,Food,0
+2026-05-23,Salary,45237,Income,Income,0
+2026-01-24,Freelance Work,3162,Income,Income,0
+2026-05-19,Healthcare Transaction,568,Expense,Healthcare,0
+2026-01-17,Transport Transaction,185,Expense,Transport,0
+2026-03-25,Food Transaction,555,Expense,Food,0
+2026-05-26,Freelance Work,9530,Income,Income,0
+2026-04-29,Transport Transaction,1349,Expense,Transport,0
+2026-06-23,Transport Transaction,1179,Expense,Transport,0
+2026-03-22,Transport Transaction,934,Expense,Transport,0
+2026-04-02,Utilities Transaction,1707,Expense,Utilities,0
+2026-02-17,Healthcare Transaction,748,Expense,Healthcare,0
+2026-01-07,Food Transaction,1027,Expense,Food,0
+2026-05-16,Groceries Transaction,845,Expense,Groceries,0
+2026-01-06,Food Transaction,414,Expense,Food,0
+2026-05-15,Food Transaction,753,Expense,Food,0
+2026-06-18,Groceries Transaction,1340,Expense,Groceries,0
+2026-03-15,Groceries Transaction,738,Expense,Groceries,0
+2026-02-04,Groceries Transaction,1833,Expense,Groceries,0
+2026-05-28,Shopping Transaction,4038,Expense,Shopping,0
+2026-04-27,Shopping Transaction,2218,Expense,Shopping,0
+2026-05-04,Groceries Transaction,2397,Expense,Groceries,0
+2026-03-08,Utilities Transaction,1123,Expense,Utilities,0
+2026-01-22,Food Transaction,360,Expense,Food,0
+2026-04-15,Utilities Transaction,1896,Expense,Utilities,0
+2026-02-13,Food Transaction,1352,Expense,Food,0
+2026-06-09,Unusual Groceries Transaction,28769,Expense,Groceries,1
+2026-06-01,Groceries Transaction,1768,Expense,Groceries,0
+2026-03-17,Utilities Transaction,995,Expense,Utilities,0
+2026-05-10,Shopping Transaction,1579,Expense,Shopping,0
+2026-03-30,Unusual Transport Transaction,21233,Expense,Transport,1
+2026-03-25,Utilities Transaction,1073,Expense,Utilities,0
+2026-04-05,Salary,31368,Income,Income,0
+2026-04-25,Salary,30304,Income,Income,0
+2026-04-09,Salary,46370,Income,Income,0
+2026-04-20,Transport Transaction,1692,Expense,Transport,0
+2026-03-08,Shopping Transaction,3326,Expense,Shopping,0
+2026-05-26,Utilities Transaction,1100,Expense,Utilities,0
+2026-02-18,Shopping Transaction,2437,Expense,Shopping,0
+2026-01-27,Transport Transaction,627,Expense,Transport,0
+2026-02-26,Freelance Work,4491,Income,Income,0
+2026-04-24,Freelance Work,2905,Income,Income,0
+2026-01-09,Transport Transaction,596,Expense,Transport,0
+2026-04-05,Healthcare Transaction,1371,Expense,Healthcare,0
+2026-05-15,Healthcare Transaction,442,Expense,Healthcare,0
+2026-01-09,Healthcare Transaction,1837,Expense,Healthcare,0
+2026-03-30,Salary,44899,Income,Income,0
+2026-04-29,Healthcare Transaction,1968,Expense,Healthcare,0
+2026-01-18,Salary,38795,Income,Income,0
+2026-03-15,Transport Transaction,384,Expense,Transport,0
+2026-02-25,Utilities Transaction,882,Expense,Utilities,0
+2026-02-02,Freelance Work,14786,Income,Income,0
+2026-06-04,Shopping Transaction,1022,Expense,Shopping,0
+2026-01-07,Shopping Transaction,4169,Expense,Shopping,0
+2026-03-04,Food Transaction,661,Expense,Food,0
+2026-03-23,Shopping Transaction,1402,Expense,Shopping,0
+2026-05-25,Utilities Transaction,2959,Expense,Utilities,0
+2026-02-09,Salary,33901,Income,Income,0
+2026-05-21,Utilities Transaction,1003,Expense,Utilities,0
+2026-01-29,Groceries Transaction,2455,Expense,Groceries,0
+2026-01-25,Utilities Transaction,612,Expense,Utilities,0
+2026-04-18,Healthcare Transaction,475,Expense,Healthcare,0
+2026-02-27,Groceries Transaction,2443,Expense,Groceries,0
+2026-01-24,Utilities Transaction,1585,Expense,Utilities,0
+2026-06-04,Salary,38359,Income,Income,0
+2026-02-07,Unusual Groceries Transaction,19897,Expense,Groceries,1
+2026-05-17,Groceries Transaction,2433,Expense,Groceries,0
+2026-05-03,Freelance Work,5450,Income,Income,0
+2026-04-06,Groceries Transaction,1056,Expense,Groceries,0
+2026-03-08,Food Transaction,1646,Expense,Food,0
+2026-02-22,Transport Transaction,1047,Expense,Transport,0
+2026-02-04,Salary,28566,Income,Income,0
+2026-02-21,Groceries Transaction,444,Expense,Groceries,0
+2026-05-18,Healthcare Transaction,800,Expense,Healthcare,0
+2026-03-03,Salary,19827,Income,Income,0
+2026-04-12,Healthcare Transaction,352,Expense,Healthcare,0
+2026-05-16,Transport Transaction,392,Expense,Transport,0
+2026-06-01,Utilities Transaction,2053,Expense,Utilities,0
+2026-02-22,Groceries Transaction,1516,Expense,Groceries,0
+2026-04-28,Groceries Transaction,2499,Expense,Groceries,0
+2026-02-14,Transport Transaction,480,Expense,Transport,0
+2026-03-13,Food Transaction,1276,Expense,Food,0
+2026-02-21,Healthcare Transaction,1925,Expense,Healthcare,0
+2026-05-31,Healthcare Transaction,1479,Expense,Healthcare,0
+2026-02-25,Transport Transaction,1700,Expense,Transport,0
+2026-05-27,Salary,19001,Income,Income,0
+2026-02-02,Food Transaction,489,Expense,Food,0
+2026-02-12,Utilities Transaction,1240,Expense,Utilities,0
+2026-01-22,Unusual Transport Transaction,19740,Expense,Transport,1
+2026-01-20,Unusual Groceries Transaction,14518,Expense,Groceries,1
+2026-02-27,Groceries Transaction,1582,Expense,Groceries,0
+2026-05-18,Shopping Transaction,4538,Expense,Shopping,0
+2026-06-03,Transport Transaction,401,Expense,Transport,0
+2026-02-13,Salary,37227,Income,Income,0
+2026-02-22,Salary,39001,Income,Income,0
+2026-03-24,Shopping Transaction,1738,Expense,Shopping,0
+2026-03-15,Shopping Transaction,3185,Expense,Shopping,0
+2026-04-30,Salary,43761,Income,Income,0
+2026-05-22,Transport Transaction,833,Expense,Transport,0
+2026-04-17,Salary,39447,Income,Income,0
+2026-04-18,Food Transaction,1844,Expense,Food,0
+2026-04-03,Shopping Transaction,4193,Expense,Shopping,0
+2026-03-28,Groceries Transaction,390,Expense,Groceries,0
+2026-04-21,Healthcare Transaction,1478,Expense,Healthcare,0
+2026-06-04,Transport Transaction,260,Expense,Transport,0
+2026-05-15,Transport Transaction,935,Expense,Transport,0
+2026-02-17,Unusual Healthcare Transaction,23183,Expense,Healthcare,1
+2026-03-01,Salary,23606,Income,Income,0
+2026-04-23,Food Transaction,1272,Expense,Food,0
+2026-01-22,Healthcare Transaction,1797,Expense,Healthcare,0
+2026-04-26,Salary,42209,Income,Income,0
+2026-05-06,Salary,32780,Income,Income,0
+2026-06-08,Food Transaction,1792,Expense,Food,0
+2026-02-04,Salary,30835,Income,Income,0
+2026-03-01,Freelance Work,5182,Income,Income,0
+2026-05-22,Salary,27214,Income,Income,0
+2026-04-19,Utilities Transaction,1563,Expense,Utilities,0
+2026-03-03,Transport Transaction,889,Expense,Transport,0
+2026-02-23,Groceries Transaction,1162,Expense,Groceries,0
+2026-02-06,Salary,19825,Income,Income,0
+2026-06-22,Utilities Transaction,1760,Expense,Utilities,0
+2026-01-16,Utilities Transaction,2466,Expense,Utilities,0
+2026-06-12,Food Transaction,1622,Expense,Food,0
+2026-05-10,Groceries Transaction,503,Expense,Groceries,0
+2026-01-20,Salary,18208,Income,Income,0
+2026-03-16,Shopping Transaction,1723,Expense,Shopping,0
+2026-06-20,Healthcare Transaction,788,Expense,Healthcare,0
+2026-05-28,Salary,44816,Income,Income,0
+2026-06-14,Food Transaction,1019,Expense,Food,0
+2026-01-08,Unusual Transport Transaction,14055,Expense,Transport,1
+2026-01-18,Transport Transaction,391,Expense,Transport,0
+2026-03-04,Salary,39093,Income,Income,0
+2026-03-06,Unusual Transport Transaction,9696,Expense,Transport,1
+2026-04-22,Utilities Transaction,1718,Expense,Utilities,0
+2026-01-07,Healthcare Transaction,312,Expense,Healthcare,0
+2026-02-19,Food Transaction,966,Expense,Food,0
+2026-03-22,Healthcare Transaction,1834,Expense,Healthcare,0
+2026-04-16,Freelance Work,14866,Income,Income,0
+2026-05-06,Salary,49693,Income,Income,0
+2026-02-01,Salary,30044,Income,Income,0
+2026-01-16,Food Transaction,332,Expense,Food,0
+2026-04-16,Utilities Transaction,965,Expense,Utilities,0
+2026-01-31,Unusual Shopping Transaction,59252,Expense,Shopping,1
+2026-01-27,Transport Transaction,696,Expense,Transport,0
+2026-03-22,Groceries Transaction,322,Expense,Groceries,0
+2026-03-07,Shopping Transaction,2851,Expense,Shopping,0
+2026-05-22,Groceries Transaction,633,Expense,Groceries,0
+2026-04-16,Healthcare Transaction,1299,Expense,Healthcare,0
+2026-03-17,Healthcare Transaction,554,Expense,Healthcare,0
+2026-05-21,Healthcare Transaction,1832,Expense,Healthcare,0
+2026-03-26,Shopping Transaction,2912,Expense,Shopping,0
+2026-04-14,Healthcare Transaction,1155,Expense,Healthcare,0
+2026-03-23,Transport Transaction,904,Expense,Transport,0
+2026-06-03,Freelance Work,12098,Income,Income,0
+2026-01-19,Transport Transaction,1725,Expense,Transport,0
+2026-06-14,Salary,21075,Income,Income,0
+2026-04-06,Utilities Transaction,2897,Expense,Utilities,0
+2026-01-24,Salary,33896,Income,Income,0
+2026-02-04,Salary,22814,Income,Income,0
+2026-06-02,Healthcare Transaction,2171,Expense,Healthcare,0
+2026-05-11,Freelance Work,5167,Income,Income,0
+2026-05-20,Salary,31054,Income,Income,0
+2026-05-29,Transport Transaction,351,Expense,Transport,0
+2026-06-21,Freelance Work,13414,Income,Income,0
+2026-04-05,Freelance Work,14168,Income,Income,0
+2026-05-04,Salary,41123,Income,Income,0
+2026-01-06,Shopping Transaction,3136,Expense,Shopping,0
+2026-06-08,Groceries Transaction,1023,Expense,Groceries,0
+2026-03-09,Utilities Transaction,744,Expense,Utilities,0
+2026-04-18,Utilities Transaction,2570,Expense,Utilities,0
+2026-06-07,Healthcare Transaction,2208,Expense,Healthcare,0
+2026-03-10,Groceries Transaction,1906,Expense,Groceries,0
+2026-02-04,Food Transaction,1488,Expense,Food,0
+2026-04-12,Shopping Transaction,1572,Expense,Shopping,0
+2026-03-20,Food Transaction,585,Expense,Food,0
+2026-06-22,Unusual Food Transaction,21274,Expense,Food,1
+2026-01-02,Shopping Transaction,3425,Expense,Shopping,0
+2026-04-12,Utilities Transaction,2050,Expense,Utilities,0
+2026-02-26,Food Transaction,1374,Expense,Food,0
+2026-02-27,Shopping Transaction,4413,Expense,Shopping,0
+2026-01-28,Groceries Transaction,851,Expense,Groceries,0
+2026-04-28,Healthcare Transaction,454,Expense,Healthcare,0
+2026-01-06,Freelance Work,8714,Income,Income,0
+2026-01-30,Utilities Transaction,714,Expense,Utilities,0
