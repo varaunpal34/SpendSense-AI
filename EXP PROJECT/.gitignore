@@ -1,0 +1,26 @@
+
+# Python environments
+.venv/
+.venv_broken/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+
+# Private user transaction data
+data/user_transactions.csv
